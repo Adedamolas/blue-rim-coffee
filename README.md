@@ -29,3 +29,5 @@ The second needs Node 22 or later and Chrome.
 The shop, address, email, menu and prices are invented. Replace them before using this for a real business.
 
 Fonts: Bowlby One, Hanken Grotesk and Sniglet, cut down to the characters used here.
+
+Taking this over? Start with [the handover skill](.claude/skills/blue-rim-coffee/SKILL.md).
